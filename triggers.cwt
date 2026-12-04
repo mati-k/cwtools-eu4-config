@@ -4376,6 +4376,13 @@ alias[trigger:variable_arithmetic_trigger] = {
 	}
 
 	## cardinality = 0..inf
+	### Alternative without which/value: variable = number
+	multiply_variable = {
+		## cardinality = 1..2
+		value[variable] = float
+	}
+
+	## cardinality = 0..inf
 	divide_variable = {
 		## cardinality = 2..2
 		which = value[variable]
@@ -4388,6 +4395,13 @@ alias[trigger:variable_arithmetic_trigger] = {
 	}
 
 	## cardinality = 0..inf
+	### Alternative without which/value: variable = number
+	divide_variable = {
+		## cardinality = 1..2
+		value[variable] = float
+	}
+
+	## cardinality = 0..inf
 	subtract_variable = {
 		## cardinality = 1..2
 		which = value[variable]
@@ -4396,11 +4410,25 @@ alias[trigger:variable_arithmetic_trigger] = {
 	}
 
 	## cardinality = 0..inf
+	### Alternative without which/value: variable = number
+	subtract_variable = {
+		## cardinality = 1..2
+		value[variable] = float
+	}
+
+	## cardinality = 0..inf
 	change_variable = {
 		## cardinality = 1..2
 		which = value[variable]
 		## cardinality = 0..1
 		value = float
+	}
+
+	## cardinality = 0..inf
+	### Alternative without which/value: variable = number
+	change_variable = {
+		## cardinality = 1..2
+		value[variable] = float
 	}
 
 	## cardinality = 0..inf
