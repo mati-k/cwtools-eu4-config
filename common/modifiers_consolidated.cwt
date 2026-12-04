@@ -12,6 +12,7 @@ types = {
 		localisation = {
 			subtype[not_flag] = {
 				name = "$"
+				## optional
 				description = "desc_$"
 			}
 		}
@@ -29,6 +30,7 @@ types = {
 		
 		localisation = {
 			name = "$"
+			## optional
 			description = "desc_$"
 		}
 	}
@@ -37,6 +39,7 @@ types = {
 		
 		localisation = {
 			name = "$"
+			## optional
 			description = "desc_$"
 		}
 	}
