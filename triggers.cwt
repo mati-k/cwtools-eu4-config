@@ -1194,7 +1194,7 @@ alias[trigger:has_colonist] = bool
 ###Returns true if country has a three star general.
 alias[trigger:has_commanding_three_star] = bool
 
-## scope = country
+## scope = { country unit }
 ###Returns true if country has a general with name.
 alias[trigger:general_with_name] = scalar
 
