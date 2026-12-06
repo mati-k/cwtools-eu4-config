@@ -434,7 +434,7 @@ alias[effect:region] = {
 }
 
 
-## scope = trade_node
+## scope = { trade_node province }
 ## push_scope = country
 ###The country in the trade node that generates the most trade power from provinces.
 alias[effect:most_province_trade_power] = {
@@ -959,7 +959,7 @@ alias[effect:random_core_country] = {
 
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to all countries that are sending privateers to the current scope.
 alias[effect:every_privateering_country] = {
 	## cardinality = 0..1
@@ -970,7 +970,7 @@ alias[effect:every_privateering_country] = {
 }
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to one random country that is sending privateers to the current scope.
 alias[effect:random_privateering_country] = {
 	## cardinality = 0..1
@@ -981,7 +981,7 @@ alias[effect:random_privateering_country] = {
 }
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to all countries that own a province in the current scope.
 alias[effect:every_trade_node_member_country] = {
 	## cardinality = 0..1
@@ -992,7 +992,7 @@ alias[effect:every_trade_node_member_country] = {
 }
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to one random country that owns a province in the current scope.
 alias[effect:random_trade_node_member_country] = {
 	## cardinality = 0..1
@@ -1014,7 +1014,7 @@ alias[effect:every_trade_node_member_province] = {
 }
 
 ## push_scope = province
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to one random province in the current trade node.
 alias[effect:random_trade_node_member_province] = {
 	## cardinality = 0..1
@@ -1173,14 +1173,14 @@ alias[trigger:region] = {
 }
 
 
-## scope = trade_node
+## scope = { trade_node province }
 ## push_scope = country
 ###The country in the trade node that generates the most trade power from provinces.
 alias[trigger:most_province_trade_power] = {
 	alias_name[trigger] = alias_match_left[trigger]
 }
 
-## scope = trade_node
+## scope = { trade_node province }
 ## push_scope = country
 ###The country with the most trade power in the node.
 alias[trigger:strongest_trade_power] = {
@@ -1525,21 +1525,21 @@ alias[trigger:any_core_country] = {
 
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to all countries that are sending privateers to the current scope.
 alias[trigger:all_privateering_country] = {
 	alias_name[trigger] = alias_match_left[trigger]
 }
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to all countries that own a province in the current trade node.
 alias[trigger:all_trade_node_member_country] = {
 	alias_name[trigger] = alias_match_left[trigger]
 }
 
 ## push_scope = country
-## scope = trade_node
+## scope = { trade_node province }
 ###Scopes to one country that is sending privateers to the current scope.
 alias[trigger:any_privateering_country] = {
 	alias_name[trigger] = alias_match_left[trigger]
@@ -1718,7 +1718,7 @@ alias[trigger:enemy_unit] = {
 	alias_name[trigger] = alias_match_left[trigger]
 }
 
-## scope = trade_node
+## scope = { trade_node province }
 ## push_scope = country
 ###Any country active in trade node.
 alias[trigger:any_country_active_in_node] = {

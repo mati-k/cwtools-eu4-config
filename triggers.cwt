@@ -5735,13 +5735,13 @@ alias[trigger:num_ships_protecting_trade] = enum[country_tags]
 ###Returns true if has at least X ships protecting trade or at least as specified country Y
 alias[trigger:num_ships_protecting_trade] = scope[country]
 
-## scope = trade_node
+## scope = { trade_node province }
 alias[trigger:has_protecting_trade_share_in_trade_node] = {
 	who = enum[country_tags]
 	who = scope[country]
 }
 
-## scope = trade_node
+## scope = { trade_node province }
 alias[trigger:has_protecting_trade_share_in_trade_node] = {
 	share = float
 }

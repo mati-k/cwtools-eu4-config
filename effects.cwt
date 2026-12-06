@@ -3153,11 +3153,11 @@ alias[effect:remove_loot] = {
 ###Changes the siege progress in the current province scope.
 alias[effect:change_siege] = int
 
-## scope = trade_node
+## scope = { trade_node province }
 ###Recalls a placed merchant in the current tradenode province scope.  Only works when the current province scope is the location of a tradenode center.
 alias[effect:recall_merchant] = scope[country]
 
-## scope = trade_node
+## scope = { trade_node province }
 ###Recalls a placed merchant in the current tradenode province scope.  Only works when the current province scope is the location of a tradenode center.
 alias[effect:recall_merchant] = enum[country_tags]
 
