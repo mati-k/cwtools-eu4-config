@@ -745,6 +745,17 @@ alias[effect:every_owned_province] = {
 }
 
 ## push_scope = province
+## scope = country
+###Scopes to all provinces the current scope or its subjects own.
+alias[effect:every_owned_or_subject_province] = {
+	## cardinality = 0..1
+	limit = {
+		alias_name[trigger] = alias_match_left[trigger]
+	}
+	alias_name[effect] = alias_match_left[effect]
+}
+
+## push_scope = province
 ## scope = { province country }
 ###Scopes to all provinces in the world. Note: executing effects on every province without a limit will cause slowdown in game. Use something more specific if you can.
 alias[effect:every_province] = {
@@ -804,6 +815,17 @@ alias[effect:random_owned_province] = {
 	## cardinality = 0..1
 	###How many provinces to apply the effect, implies 'type = random' unless explicitly set
 	amount = int[1..inf]
+}
+
+## push_scope = province
+## scope = country
+###Scopes to one random province the current scope or its subjects own.
+alias[effect:random_owned_or_subject_province] = {
+	## cardinality = 0..1
+	limit = {
+		alias_name[trigger] = alias_match_left[trigger]
+	}
+	alias_name[effect] = alias_match_left[effect]
 }
 
 ## push_scope = trade_node
@@ -1275,6 +1297,13 @@ alias[trigger:all_owned_province] = {
 	alias_name[trigger] = alias_match_left[trigger]
 }
 
+## scope = country
+## push_scope = province
+###Scopes to all provinces owned by the current scope or its subjects.
+alias[trigger:all_owned_or_subject_province] = {
+	alias_name[trigger] = alias_match_left[trigger]
+}
+
 
 ## scope = { country province }
 ## push_scope = province
@@ -1404,6 +1433,13 @@ alias[trigger:any_heretic_province] = {
 ## push_scope = province
 ###Scopes to one province owned by the current scope.
 alias[trigger:any_owned_province] = {
+	alias_name[trigger] = alias_match_left[trigger]
+}
+
+## scope = country
+## push_scope = province
+###Scopes to one province owned by the current scope or its subjects.
+alias[trigger:any_owned_or_subject_province] = {
 	alias_name[trigger] = alias_match_left[trigger]
 }
 
