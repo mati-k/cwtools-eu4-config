@@ -88,6 +88,7 @@ event = {
 
 	## cardinality = 0..1
 	###Only displays the event to country validating the trigger
+	## push_scope = country
 	major_trigger = { alias_name[trigger] = alias_match_left[trigger] }
 
 	## cardinality = 0..1
