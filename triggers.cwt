@@ -5679,11 +5679,11 @@ alias[trigger:humiliated] = scope[country]
 
 ## scope = province
 ###Returns true if scoped province is in the same trade node as specified province
-alias[trigger:same_trade_node_as] = scope[trade_node]
+alias[trigger:same_trade_node_as] = scope[province]
 
 ## scope = province
 ###Returns true if scoped province is in the same trade node as specified province
-alias[trigger:same_trade_node_as] = <trade_node>
+alias[trigger:same_trade_node_as] = <province_id>
 
 ## scope = country
 ###Returns true if scoped country has same home trade node as specified country
