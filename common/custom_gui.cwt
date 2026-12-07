@@ -34,14 +34,17 @@ types = {
 custom_button = {
 	###Must match a scripted guiButtonType in a .gui file
 	name = scalar
+	## cardinality = 0..1
 	###If true, the button will be shown in the interface
 	potential = {
 		alias_name[trigger] = alias_match_left[trigger]
 	}
+	## cardinality = 0..1
 	###If true, the button will be clickable
 	trigger = {
 		alias_name[trigger] = alias_match_left[trigger]
 	}
+	## cardinality = 0..1
 	###The code that runs when the button is clicked
 	effect = {
 		alias_name[effect] = alias_match_left[effect]
@@ -55,7 +58,8 @@ custom_button = {
 	frame = {
 		###Which frame of the frame file to use
 		number = int
-		###When to use the specified frame
+		## cardinality = 0..1
+		###When to use the specified frame (none: always; the first matching frame is used)
 		trigger = {
 			alias_name[trigger] = alias_match_left[trigger]
 		}
@@ -65,6 +69,7 @@ custom_button = {
 custom_text_box = {
 	###Must match a scripted instantTextBoxType in a .gui file
 	name = scalar
+	## cardinality = 0..1
 	###If true, the text box will be shown
 	potential = {
 		alias_name[trigger] = alias_match_left[trigger]
@@ -77,6 +82,7 @@ custom_text_box = {
 custom_icon = {
 	###Must match a scripted iconType in a .gui file
 	name = scalar
+	## cardinality = 0..1
 	###If true, the icon will be shown in the interface
 	potential = {
 		alias_name[trigger] = alias_match_left[trigger]
@@ -89,7 +95,8 @@ custom_icon = {
 	frame = {
 		###Which frame of the frame file to use
 		number = int
-		###When to use the specified frame
+		## cardinality = 0..1
+		###When to use the specified frame (none: always; the first matching frame is used)
 		trigger = {
 			alias_name[trigger] = alias_match_left[trigger]
 		}
@@ -102,14 +109,17 @@ custom_icon = {
 custom_shield = {
 	###Must match a scripted guiButtonType in a .gui file
 	name = scalar
+	## cardinality = 0..1
 	###If true, the shield will be visible
 	potential = {
 		alias_name[trigger] = alias_match_left[trigger]
 	}
+	## cardinality = 0..1
 	###If true, the shield is clickable
 	trigger = {
 		alias_name[trigger] = alias_match_left[trigger]
 	}
+	## cardinality = 0..1
 	###The code that runs when clicked
 	effect = {
 		alias_name[effect] = alias_match_left[effect]
@@ -126,6 +136,7 @@ custom_shield = {
 custom_window = {
 	###Must match a scripted windowType in a .gui file
 	name = scalar
+	## cardinality = 0..1
 	###Determines when the window is visible, and will affect every other gui object inside it, not running their potentials if the window isn't visible.
 	potential = {
 		alias_name[trigger] = alias_match_left[trigger]
