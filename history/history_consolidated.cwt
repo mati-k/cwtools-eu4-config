@@ -8,18 +8,6 @@ types = {
         path = "game/history/diplomacy"
         name_from_file = yes
         type_per_file = yes
-        subtype[normal] = {
-            ## cardinality = 0..0
-            date_field = {
-                scalar = scalar
-            }
-        }
-		## type_key_filter = celestial_empire
-        subtype[celestial] = {
-        }
-		## type_key_filter = hre
-        subtype[hre] = {
-        }
     }
 	#Todo: The name presumably has some requirements, but they are ignored for now
 
@@ -80,57 +68,52 @@ advisor_id = {
 
 
 diplomacy_history = {
-	subtype[normal] = {
-		## cardinality = 0..inf
-		<subject_type> = {
-			first = enum[country_tags]
-			second = enum[country_tags]
-			start_date = date_field
-			end_date = date_field
-		}
-
-		## cardinality = 0..inf
-		alliance = {
-			first = enum[country_tags]
-			second = enum[country_tags]
-			start_date = date_field
-			end_date = date_field
-			## cardinality = 0..1
-			trade_league = 1
-		}
-
-		## cardinality = 0..inf
-		enum[other_diplo_history] = {
-			first = enum[country_tags]
-			second = enum[country_tags]
-			start_date = date_field
-			end_date = date_field
-		}
-
-		## cardinality = 0..inf
-		dependency = {
-			#or can you have different stuff entered there? <subject_type> would make sense except they already have their own stuff
-			subject_type = <subject_type>
-			first = enum[country_tags]
-			second = enum[country_tags]
-			start_date = date_field
-			end_date = date_field
-		}
+	## cardinality = 0..inf
+	<subject_type> = {
+		first = enum[country_tags]
+		second = enum[country_tags]
+		start_date = date_field
+		end_date = date_field
 	}
 
-	subtype[celestial] = {
-		## cardinality = 0..inf
-		date_field = {
-			celestial_emperor = enum[country_tags]
-			celestial_emperor = ---
-		}
+	## cardinality = 0..inf
+	alliance = {
+		first = enum[country_tags]
+		second = enum[country_tags]
+		start_date = date_field
+		end_date = date_field
+		## cardinality = 0..1
+		trade_league = 1
 	}
-	subtype[hre] = {
-		## cardinality = 0..inf
-		date_field = {
-			emperor = enum[country_tags]
-			emperor = ---
-		}
+
+	## cardinality = 0..inf
+	enum[other_diplo_history] = {
+		first = enum[country_tags]
+		second = enum[country_tags]
+		start_date = date_field
+		end_date = date_field
+	}
+
+	## cardinality = 0..inf
+	dependency = {
+		#or can you have different stuff entered there? <subject_type> would make sense except they already have their own stuff
+		subject_type = <subject_type>
+		first = enum[country_tags]
+		second = enum[country_tags]
+		start_date = date_field
+		end_date = date_field
+	}
+
+	###Emperor history (vanilla keeps it in hre.txt and celestial_empire.txt, but the game reads every file)
+	## cardinality = 0..inf
+	date_field = {
+		celestial_emperor = enum[country_tags]
+		celestial_emperor = ---
+	}
+	## cardinality = 0..inf
+	date_field = {
+		emperor = enum[country_tags]
+		emperor = ---
 	}
 }
 
