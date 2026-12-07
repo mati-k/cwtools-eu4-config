@@ -42,7 +42,9 @@ alias[effect:add_latest_building] = {
 	tax = yes
 	## cardinality = 0..1
 	trade = yes
-	builder = ROOT
+	###The country whose technology decides the building level ($builder$ = { dip_tech = 22 })
+	builder = scope[country]
+	builder = enum[country_tags]
 }
 
 ## scope = country
