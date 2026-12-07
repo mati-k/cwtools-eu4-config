@@ -100,14 +100,6 @@ event = {
 		is_triggered_only = yes
 	}
 
-	subtype[triggered] = { #experiment
-		## severity = info
-		## cardinality = 0..0
-		mean_time_to_happen = {
-			days = 1
-		}
-	}
-
 	## cardinality = 0..1
 	fire_only_once = bool
 
