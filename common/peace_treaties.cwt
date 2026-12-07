@@ -101,12 +101,16 @@ peace_treaty = {
 		alias_name[effect] = alias_match_left[effect]
 	}
 
+	## replace_scope = { root = country this = country from = country }
 	###Defaults to always evaluate to 0. Mandatory to have entry called "ai_value". Its value at the end of the ai_weight scope is what will be used
 	ai_weight = {
+		## cardinality = 0..1
 		export_to_variable = {
 			variable_name = ai_value
 			value = int
 		}
+		###Effects are run in order, then ai_value is read (e.g. export a trigger_value:, then set_variable / multiply_variable it)
+		alias_name[effect] = alias_match_left[effect]
 		## cardinality = 0..1
 		## replace_scope = { root = country this = country from = country }
 		###if limit evaluates false, ai_weight will evaluate to 0 regardless
