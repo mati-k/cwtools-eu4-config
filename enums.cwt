@@ -421,58 +421,6 @@ enums = {
 		}
 		start_from_root = yes
 	}
-	enum[modifier_value] = {
-		administrative_efficiency
-		army_tradition
-		artillery_power
-		build_cost
-		cavalry_power
-		core_creation
-		defensiveness
-		development_cost
-		diplomatic_reputation
-		discipline
-		female_advisor_chance
-		fire_damage
-		galley_power
-		global_manpower
-		global_manpower_modifier
-		global_missionary_strength
-		global_ship_trade_power
-		global_spy_defence
-		global_tax_modifier
-		global_trade_goods_size_modifier
-		heavy_ship_power
-		infantry_power
-		influence_to_vassal_elevation_cost
-		inti_reforms_passed
-		land_forcelimit_modifier
-		land_morale
-		legitimacy
-		local_build_time
-		local_development_cost
-		local_institution_spread
-		max_absolutism
-		mercenary_discipline
-		missionaries
-		movement_speed
-		naval_forcelimit_modifier
-		num_accepted_cultures
-		prestige
-		ship_durability
-		shock_damage
-		siege_ability
-		spy_offence
-		stability_cost_to_declare_war
-		tolerance_heathen
-		tolerance_heretic
-		tolerance_own
-		trade_efficiency
-		trade_steering
-		naval_morale
-		maya_reforms_passed
-		num_of_age_rewards
-	}
 	enum[native_policies] = {
 		native_policy_coexist
 		native_policy_trade
