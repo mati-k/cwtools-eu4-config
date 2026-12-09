@@ -1332,7 +1332,7 @@ alias[modifier:heavy_ship_number_of_cannons_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
-alias[modifier:heavy_ship_hull_size] = float
+alias[modifier:heavy_ship_hull_size_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
@@ -1340,7 +1340,7 @@ alias[modifier:light_ship_number_of_cannons_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
-alias[modifier:light_ship_hull_size] = float
+alias[modifier:light_ship_hull_size_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
@@ -1348,7 +1348,7 @@ alias[modifier:galley_number_of_cannons_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
-alias[modifier:galley_hullsize] = float
+alias[modifier:galley_hull_size_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
@@ -1356,7 +1356,7 @@ alias[modifier:transport_number_of_cannons_modifier] = float
 
 # TODO: add fleet/ship/flagship scope
 ## scope = country
-alias[modifier:transport_hullsize] = float
+alias[modifier:transport_hull_size_modifier] = float
 
 ## scope = country
 alias[modifier:loyalty_change_on_revoked] = float
