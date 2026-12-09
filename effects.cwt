@@ -83,6 +83,19 @@ alias[effect:divide_variable] = {
 }
 
 ## scope = any
+###Rounds the variable: value > 0 rounds up (ceiling), value = 0 rounds to nearest, value < 0 rounds down (floor)
+alias[effect:round_variable] = {
+	which = value[variable]
+	value = float
+}
+## scope = any
+### Alternative without using which or value
+alias[effect:round_variable] = {
+	## cardinality = 1..1
+	value[variable] = float
+}
+
+## scope = any
 ### Paradox reports that which = is optional
 alias[effect:change_variable] = {
 	## cardinality = 2..2

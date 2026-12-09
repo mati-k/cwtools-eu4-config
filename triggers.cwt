@@ -4432,6 +4432,19 @@ alias[trigger:variable_arithmetic_trigger] = {
 	}
 
 	## cardinality = 0..inf
+	round_variable = {
+		which = value[variable]
+		value = float
+	}
+
+	## cardinality = 0..inf
+	### Alternative without which/value: variable = number
+	round_variable = {
+		## cardinality = 1..1
+		value[variable] = float
+	}
+
+	## cardinality = 0..inf
 	check_variable = {
 		## cardinality = 1..2
 		which = value[variable]
