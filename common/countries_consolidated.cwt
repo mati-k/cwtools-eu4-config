@@ -93,9 +93,10 @@ country_file = {
 	}
 	
 	## cardinality = 0..1
+	###0-based indices into the flag_color list of common/custom_country_colors
 	revolutionary_colors = {
 		## cardinality = 3..3
-		int[0..16]
+		enum[flag_colors]
 	}
 
 	#usually needed but the "specials" survive without
