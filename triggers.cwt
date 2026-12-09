@@ -4217,6 +4217,7 @@ alias[trigger:trading_part] = {
 alias[trigger:trading_policy_in_node] = {
 	node = scope[trade_node]
 	node = scope[province]
+	node = <province_id>
 	policy = <trading_policy>
 	policy = any
 }
