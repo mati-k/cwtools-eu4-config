@@ -89,6 +89,7 @@ modifiers = {
 	election_cycle = country
 	embargo_efficiency = country
 	embracement_cost = country
+	engagement_cost = country
 	enemy_core_creation = country
 	enforce_religion_cost = country
 	envoy_travel_time = country
@@ -1357,6 +1358,11 @@ alias[modifier:transport_number_of_cannons_modifier] = float
 # TODO: add fleet/ship/flagship scope
 ## scope = country
 alias[modifier:transport_hull_size_modifier] = float
+
+# TODO: add fleet/ship/flagship scope
+## scope = country
+###Changes how much naval engagement width a ship takes up (used by special ship modifiers)
+alias[modifier:engagement_cost] = float
 
 ## scope = country
 alias[modifier:loyalty_change_on_revoked] = float
