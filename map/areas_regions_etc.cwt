@@ -132,7 +132,8 @@ mapclimate = {
 region = {
 	## cardinality = 0..1
 	areas = {
-		## cardinality = 1..inf
+		###May be empty, like a missing areas block (mods empty vanilla regions they do not use)
+		## cardinality = 0..inf
 		<area.used>
 	}
 
