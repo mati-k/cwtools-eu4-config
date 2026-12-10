@@ -109,7 +109,8 @@ country_file = {
 	#usually needed but the "specials" survive without
 	## severity = warning
 	historical_units = {
-		## cardinality = 1..inf
+		###May be empty, like a missing block
+		## cardinality = 0..inf
 		<unit_type>
 	}
 	monarch_names = {
