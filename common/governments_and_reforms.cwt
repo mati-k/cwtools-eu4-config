@@ -546,6 +546,9 @@ government_reform = {
 			allow = {
 				## cardinality = 0..inf
 				has_dlc = enum[DLCs]
+				## cardinality = 0..1
+				###True when the "Limited Country Forming" game option is on; like has_dlc, fixed for the whole game
+				end_game_tags_blocked = bool
 				## cardinality = 0..inf
 				NOT = {
 					## cardinality = 0..inf
