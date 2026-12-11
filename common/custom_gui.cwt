@@ -64,6 +64,9 @@ custom_button = {
 			alias_name[trigger] = alias_match_left[trigger]
 		}
 	}
+	## cardinality = 0..1
+	###Use the value of a variable to determine the button frame
+	frame_variable = scalar
 }
 
 custom_text_box = {
