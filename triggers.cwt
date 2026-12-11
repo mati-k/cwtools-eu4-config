@@ -477,6 +477,10 @@ alias[trigger:consort_culture] = <province_id>
 alias[trigger:consort_has_personality] = <ruler_personality>
 
 ## scope = country
+###Returns true if the country's consort has the specified personality (an ancestor personality, from /Europa Universalis IV/common/ancestor_personalities).
+alias[trigger:consort_has_personality] = <ancestor_personalities>
+
+## scope = country
 ###Returns true if the country has a consort with an military skill of at least X.
 alias[trigger:consort_mil] = int
 
@@ -1846,6 +1850,10 @@ alias[trigger:heir_has_consort_dynasty] = bool
 ## scope = country
 ###Returns true if the country's heir has the specified personality.
 alias[trigger:heir_has_personality] = <ruler_personality>
+
+## scope = country
+###Returns true if the country's heir has the specified personality (an ancestor personality, from /Europa Universalis IV/common/ancestor_personalities).
+alias[trigger:heir_has_personality] = <ancestor_personalities>
 
 ## scope = country
 ###Returns true if the country's heir and ruler have the same dynasty.
@@ -3916,6 +3924,10 @@ alias[trigger:ruler_culture] = scope[province]
 ## scope = country
 ###Returns true if the country's ruler has the specified personality.
 alias[trigger:ruler_has_personality] = <ruler_personality>
+
+## scope = country
+###Returns true if the country's ruler has the specified personality (an ancestor personality, from /Europa Universalis IV/common/ancestor_personalities).
+alias[trigger:ruler_has_personality] = <ancestor_personalities>
 
 ## scope = country
 ###Returns true if the country has foreign ruler.

@@ -1736,8 +1736,16 @@ alias[effect:change_mil] = int[-6..6]
 alias[effect:add_ruler_personality] = <ruler_personality>
 
 ## scope = country
+###Adds the defined personality to the current ruler. Ancestor personalities (/Europa Universalis IV/common/ancestor_personalities) can be held like ruler personalities.
+alias[effect:add_ruler_personality] = <ancestor_personalities>
+
+## scope = country
 ###Removes the defined personality to the current ruler. Ruler personalities are found in /Europa Universalis IV/common/ruler_personalities/00_core.txt
 alias[effect:remove_ruler_personality] = <ruler_personality>
+
+## scope = country
+###Removes the defined personality to the current ruler. Ancestor personalities (/Europa Universalis IV/common/ancestor_personalities) can be held like ruler personalities.
+alias[effect:remove_ruler_personality] = <ancestor_personalities>
 
 ## scope = country
 ###Defines a ruler flag for the current scope's ruler. Flags can be appended with scopes or event targets via e.g. @root
@@ -2006,8 +2014,16 @@ alias[effect:define_ruler] = {
 alias[effect:add_queen_personality] = <ruler_personality>
 
 ## scope = country
+###Adds the defined personality to the current consort. Ancestor personalities (/Europa Universalis IV/common/ancestor_personalities) can be held like ruler personalities.
+alias[effect:add_queen_personality] = <ancestor_personalities>
+
+## scope = country
 ###Removes the defined personality to the current consort. Ruler personalities are found in /Europa Universalis IV/common/ruler_personalities/00_core.txt
 alias[effect:remove_queen_personality] = <ruler_personality>
+
+## scope = country
+###Removes the defined personality to the current consort. Ancestor personalities (/Europa Universalis IV/common/ancestor_personalities) can be held like ruler personalities.
+alias[effect:remove_queen_personality] = <ancestor_personalities>
 
 ## scope = country
 ###Defines a ruler flag for the current scope's consort. Flags can be appended with scopes or event targets via e.g. @root, if the consort becomes ruler then the consort flag becomes ruler flag
@@ -2160,8 +2176,16 @@ alias[effect:change_heir_mil] = int[-6..6]
 alias[effect:add_heir_personality] = <ruler_personality>
 
 ## scope = country
+###Adds the defined personality to the current heir. Ancestor personalities (/Europa Universalis IV/common/ancestor_personalities) can be held like ruler personalities.
+alias[effect:add_heir_personality] = <ancestor_personalities>
+
+## scope = country
 ###Removes the defined personality from the current heir. Ruler personalities are found in /Europa Universalis IV/common/ruler_personalities/00_core.txt
 alias[effect:remove_heir_personality] = <ruler_personality>
+
+## scope = country
+###Removes the defined personality from the current heir. Ancestor personalities (/Europa Universalis IV/common/ancestor_personalities) can be held like ruler personalities.
+alias[effect:remove_heir_personality] = <ancestor_personalities>
 
 ## scope = country
 ###Defines an heir flag for the current scope's heir. Flags can be appended with scopes or event targets via e.g. @root, if a heir becomes ruler then the heir flag will become a ruler flag.
